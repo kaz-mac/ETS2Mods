@@ -1,0 +1,31 @@
+Dafeiyu Passenger
+Unofficial fan mod for Euro Truck Simulator 2
+
+Original whale girl design (溟月) by 上善无形
+https://www.bilibili.com/opus/1231977657712771073
+Original reference linked by ZipZipPipe
+https://b23.tv/Kn7yvnF
+
+Dafeiyu maid design adapted by ZipZipPipe
+https://www.bilibili.com/video/BV1Hxah6BEw4/
+https://www.bilibili.com/opus/1247156596114456581
+
+Additional reference for the chibi interpretation
+这个刀子真甜
+https://www.bilibili.com/video/BV1b6Jq6uEx3/
+
+3D adaptation and ETS2 mod by Kaz (2026)
+Kaz adapted the character into a chibi passenger with a new 3D model,
+textures, four seated animation loops, shop icons and a Mod Manager thumbnail.
+
+The mod and character images are licensed under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+You may share and adapt this mod for noncommercial purposes under this
+license. Credit the creators, keep the license link, indicate changes,
+and share adaptations under the same license.
+
+No affiliation with or endorsement by DeepSeek, SCS Software or the
+original artists is implied. The license does not grant trademark rights.
+Provided as is, without warranty. To the extent permitted by applicable
+law, the author accepts no liability for damages arising from use.
